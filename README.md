@@ -3,14 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nghiepcoder17v/Nghiepcoder17v/main/assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nghiepcoder17v/Nghiepcoder17v/main/assets/hero-light.svg">
-  <img alt="Hà Văn Nghiệp — Student @ UIT · Aspiring Data Engineer" src="https://raw.githubusercontent.com/Nghiepcoder17v/Nghiepcoder17v/main/assets/hero-light.svg" width="900">
+  <img alt="Nghiep Ha Van — Student @ UIT · Aspiring Data Engineer" src="https://raw.githubusercontent.com/Nghiepcoder17v/Nghiepcoder17v/main/assets/hero-light.svg" width="900">
 </picture>
 
 <a href="https://github.com/Nghiepcoder17v"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="mailto:Havannghiep7798@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<!-- LinkedIn: thay YOUR-ID bằng phần cuối URL hồ sơ rồi bỏ comment
-<a href="https://www.linkedin.com/in/YOUR-ID/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
--->
+<a href="https://www.linkedin.com/in/nghiepcoder17v/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
 <br><br>
 
@@ -27,7 +25,7 @@
 Student at **UIT** (University of Information Technology, VNU-HCM), aiming for Data Engineering.
 I build data pipelines and the applications that produce the data: from a transactional database to a star-schema warehouse and the analytics on top of it.
 
-🇻🇳 *Xin chào! Mình là Hà Văn Nghiệp, sinh viên UIT, đang theo định hướng Data Engineering.*
+🇻🇳 *Xin chào! Mình là Nghiep Ha Van, sinh viên UIT, đang theo định hướng Data Engineering.*
 
 ## Featured project
 
