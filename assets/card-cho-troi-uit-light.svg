@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Chợ Trời UIT: UIT student marketplace + end-to-end data pipeline — OLTP app to star-schema warehouse. 0 stars, 0 forks, 0 open issues">
-<title>Chợ Trời UIT — 0 stars</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Chợ Trời UIT: UIT student marketplace + end-to-end data pipeline — OLTP app to star-schema warehouse. 3 stars, 0 forks, 0 open issues">
+<title>Chợ Trời UIT — 3 stars</title>
 <defs>
 <clipPath id="cardClip"><rect x="0" y="0" width="900" height="132" rx="12"/></clipPath>
 <linearGradient id="barG" x1="0" y1="0" x2="0" y2="1">
@@ -29,6 +29,6 @@
 <g class="up" style="animation-delay:0.40s"><rect x="30.0" y="97" width="64.7" height="20" rx="10" fill="#eaeef2" stroke="#d1d9e0"/><text x="62.3" y="111" class="chip" fill="#59636e">FastAPI</text></g><g class="up" style="animation-delay:0.46s"><rect x="102.7" y="97" width="83.0" height="20" rx="10" fill="#eaeef2" stroke="#d1d9e0"/><text x="144.2" y="111" class="chip" fill="#59636e">SQL Server</text></g><g class="up" style="animation-delay:0.52s"><rect x="193.7" y="97" width="40.3" height="20" rx="10" fill="#eaeef2" stroke="#d1d9e0"/><text x="213.8" y="111" class="chip" fill="#59636e">ETL</text></g><g class="up" style="animation-delay:0.58s"><rect x="242.0" y="97" width="52.5" height="20" rx="10" fill="#eaeef2" stroke="#d1d9e0"/><text x="268.3" y="111" class="chip" fill="#59636e">React</text></g>
 <g class="up" style="animation-delay:.46s"><text x="308.5" y="111" class="m" fill="#818b98">Python · TypeScript · Star Schema</text></g>
 <line x1="598" y1="34" x2="598" y2="98" stroke="#d1d9e0" stroke-width="1"/>
-<g class="up" style="animation-delay:0.34s"><text x="632" y="64" class="sv" fill="#9a6700">0</text><text x="632" y="84" class="sl" fill="#59636e">STARS</text></g><g class="up" style="animation-delay:0.43s"><text x="736" y="64" class="sv" fill="#0969da">0</text><text x="736" y="84" class="sl" fill="#59636e">FORKS</text></g><g class="up" style="animation-delay:0.52s"><text x="840" y="64" class="sv" fill="#1a7f37">0</text><text x="840" y="84" class="sl" fill="#59636e">ISSUES</text></g>
+<g class="up" style="animation-delay:0.34s"><text x="632" y="64" class="sv" fill="#9a6700">3</text><text x="632" y="84" class="sl" fill="#59636e">STARS</text></g><g class="up" style="animation-delay:0.43s"><text x="736" y="64" class="sv" fill="#0969da">0</text><text x="736" y="84" class="sl" fill="#59636e">FORKS</text></g><g class="up" style="animation-delay:0.52s"><text x="840" y="64" class="sv" fill="#1a7f37">0</text><text x="840" y="84" class="sl" fill="#59636e">ISSUES</text></g>
 </g>
 </svg>
