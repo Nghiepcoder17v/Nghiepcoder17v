@@ -288,8 +288,8 @@ ${stats}
 
 const HERO = {
   prompt: 'Nghiepcoder17v ~ $ whoami',
-  name: 'Hà Văn Nghiệp',
-  handle: 'Nghiep',
+  name: 'Nghiep Ha Van',
+  handle: 'NghiepCoder17v',
   role: `Student @ UIT ${DOT} Aspiring Data Engineer`,
   focus: `Data Modeling ${DOT} ETL/ELT ${DOT} SQL Analytics ${DOT} FastAPI`,
 };
