@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Hà Văn Nghiệp (Nghiep) — Student @ UIT · Aspiring Data Engineer">
-<title>Hà Văn Nghiệp — Student @ UIT · Aspiring Data Engineer</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Nghiep Ha Van (NghiepCoder17v) — Student @ UIT · Aspiring Data Engineer">
+<title>Nghiep Ha Van — Student @ UIT · Aspiring Data Engineer</title>
 <defs>
 <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1b2230"/>
@@ -47,7 +47,7 @@
 <text x="48" y="62" class="p" fill="#39c5cf">Nghiepcoder17v ~ $ whoami</text>
 <rect class="caret" x="238.5" y="50" width="7" height="13" fill="#39c5cf"/>
 </g>
-<g class="up" style="animation-delay:.55s"><text x="48" y="106"><tspan class="nm" fill="#e6edf3">Hà Văn Nghiệp</tspan><tspan class="hd" fill="#39c5cf" dx="13">Nghiep</tspan></text></g>
+<g class="up" style="animation-delay:.55s"><text x="48" y="106"><tspan class="nm" fill="#e6edf3">Nghiep Ha Van</tspan><tspan class="hd" fill="#39c5cf" dx="13">NghiepCoder17v</tspan></text></g>
 <rect class="rule" x="48" y="119.5" width="64" height="3" rx="1.5" fill="url(#accentG)"/>
 <g class="up" style="animation-delay:.7s"><text x="48" y="148" class="rl" fill="#8b949e">Student @ UIT · Aspiring Data Engineer</text></g>
 <g class="up" style="animation-delay:.82s"><text x="48" y="171" class="fc" fill="#6e7681">Data Modeling · ETL/ELT · SQL Analytics · FastAPI</text></g>
